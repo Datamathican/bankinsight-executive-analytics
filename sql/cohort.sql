@@ -1,0 +1,1 @@
+WITH a AS (SELECT segment, month, COUNT(*) active_at_start,SUM(exited) exits FROM performance JOIN customers USING(id) GROUP BY segment,month) SELECT *, 1.0*active_at_start/FIRST_VALUE(active_at_start) OVER(PARTITION BY segment ORDER BY month) retention FROM a;

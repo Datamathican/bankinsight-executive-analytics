@@ -1,0 +1,1 @@
+WITH a AS (SELECT (month-1)/12+1 AS year, SUM(revenue)/100.0 revenue, SUM(cost)/100.0 cost, SUM(loss)/100.0 credit_loss, COUNT(DISTINCT id) customers, SUM(exited) exits FROM performance GROUP BY 1) SELECT *, revenue-cost-credit_loss AS contribution, 1.0*cost/revenue AS cost_income, 1.0*exits/customers AS attrition FROM a ORDER BY year;

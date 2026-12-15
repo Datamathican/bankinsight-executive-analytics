@@ -1,0 +1,1 @@
+WITH a AS (SELECT month, SUM(revenue)/100.0 revenue,SUM(cost)/100.0 cost,SUM(loss)/100.0 credit_loss,SUM(revenue-cost-loss)/100.0 contribution FROM performance GROUP BY month) SELECT *, AVG(contribution) OVER(ORDER BY month ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) rolling_3m, contribution-LAG(contribution,12) OVER(ORDER BY month) yoy_change FROM a;

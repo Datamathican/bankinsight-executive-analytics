@@ -1,0 +1,19 @@
+year,segment,product,contribution,exits,customers,contribution_rank,yoy_change
+1,Mass,Current account,123616.25,15,405,1,
+1,Premium,Current account,116923.23,7,142,2,
+1,Premium,Personal loan,113824.25,6,148,3,
+1,Premium,Credit card,104832.3,6,138,4,
+1,Mass,Credit card,95533.8,18,408,5,
+1,Mass,Personal loan,90573.38,14,385,6,
+1,Young,Current account,16612.98,6,144,7,
+1,Young,Credit card,6260.08,11,121,8,
+1,Young,Personal loan,5393.9,3,109,9,
+2,Premium,Current account,114883.08,10,135,1,-2040.1499999999942
+2,Mass,Current account,112959.78,34,390,2,-10656.470000000001
+2,Premium,Personal loan,106808.49,15,142,3,-7015.759999999995
+2,Premium,Credit card,100533.75,8,132,4,-4298.550000000003
+2,Mass,Credit card,78876.22,31,390,5,-16657.58
+2,Mass,Personal loan,75858.83,22,371,6,-14714.550000000003
+2,Young,Current account,12644.84,16,138,7,-3968.1399999999994
+2,Young,Personal loan,918.2,15,106,8,-4475.7
+2,Young,Credit card,699.04,17,110,9,-5561.04

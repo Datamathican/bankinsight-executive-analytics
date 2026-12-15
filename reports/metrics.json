@@ -1,0 +1,950 @@
+{
+  "annual": [
+    {
+      "year": 1,
+      "revenue": 1213783.5,
+      "cost": 445773.24,
+      "credit_loss": 94440.09,
+      "customers": 2000,
+      "exits": 86,
+      "contribution": 673570.17,
+      "cost_income": 0.3672592682302898,
+      "attrition": 0.043
+    },
+    {
+      "year": 2,
+      "revenue": 1220423.73,
+      "cost": 496807.4,
+      "credit_loss": 119434.1,
+      "customers": 1914,
+      "exits": 168,
+      "contribution": 604182.23,
+      "cost_income": 0.4070777942018548,
+      "attrition": 0.0877742946708464
+    }
+  ],
+  "segment": [
+    {
+      "year": 1,
+      "segment": "Mass",
+      "product": "Current account",
+      "contribution": 123616.25,
+      "exits": 15,
+      "customers": 405,
+      "contribution_rank": 1,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Premium",
+      "product": "Current account",
+      "contribution": 116923.23,
+      "exits": 7,
+      "customers": 142,
+      "contribution_rank": 2,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Premium",
+      "product": "Personal loan",
+      "contribution": 113824.25,
+      "exits": 6,
+      "customers": 148,
+      "contribution_rank": 3,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Premium",
+      "product": "Credit card",
+      "contribution": 104832.3,
+      "exits": 6,
+      "customers": 138,
+      "contribution_rank": 4,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Mass",
+      "product": "Credit card",
+      "contribution": 95533.8,
+      "exits": 18,
+      "customers": 408,
+      "contribution_rank": 5,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Mass",
+      "product": "Personal loan",
+      "contribution": 90573.38,
+      "exits": 14,
+      "customers": 385,
+      "contribution_rank": 6,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Young",
+      "product": "Current account",
+      "contribution": 16612.98,
+      "exits": 6,
+      "customers": 144,
+      "contribution_rank": 7,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Young",
+      "product": "Credit card",
+      "contribution": 6260.08,
+      "exits": 11,
+      "customers": 121,
+      "contribution_rank": 8,
+      "yoy_change": null
+    },
+    {
+      "year": 1,
+      "segment": "Young",
+      "product": "Personal loan",
+      "contribution": 5393.9,
+      "exits": 3,
+      "customers": 109,
+      "contribution_rank": 9,
+      "yoy_change": null
+    },
+    {
+      "year": 2,
+      "segment": "Premium",
+      "product": "Current account",
+      "contribution": 114883.08,
+      "exits": 10,
+      "customers": 135,
+      "contribution_rank": 1,
+      "yoy_change": -2040.1499999999942
+    },
+    {
+      "year": 2,
+      "segment": "Mass",
+      "product": "Current account",
+      "contribution": 112959.78,
+      "exits": 34,
+      "customers": 390,
+      "contribution_rank": 2,
+      "yoy_change": -10656.470000000001
+    },
+    {
+      "year": 2,
+      "segment": "Premium",
+      "product": "Personal loan",
+      "contribution": 106808.49,
+      "exits": 15,
+      "customers": 142,
+      "contribution_rank": 3,
+      "yoy_change": -7015.759999999995
+    },
+    {
+      "year": 2,
+      "segment": "Premium",
+      "product": "Credit card",
+      "contribution": 100533.75,
+      "exits": 8,
+      "customers": 132,
+      "contribution_rank": 4,
+      "yoy_change": -4298.550000000003
+    },
+    {
+      "year": 2,
+      "segment": "Mass",
+      "product": "Credit card",
+      "contribution": 78876.22,
+      "exits": 31,
+      "customers": 390,
+      "contribution_rank": 5,
+      "yoy_change": -16657.58
+    },
+    {
+      "year": 2,
+      "segment": "Mass",
+      "product": "Personal loan",
+      "contribution": 75858.83,
+      "exits": 22,
+      "customers": 371,
+      "contribution_rank": 6,
+      "yoy_change": -14714.550000000003
+    },
+    {
+      "year": 2,
+      "segment": "Young",
+      "product": "Current account",
+      "contribution": 12644.84,
+      "exits": 16,
+      "customers": 138,
+      "contribution_rank": 7,
+      "yoy_change": -3968.1399999999994
+    },
+    {
+      "year": 2,
+      "segment": "Young",
+      "product": "Personal loan",
+      "contribution": 918.2,
+      "exits": 15,
+      "customers": 106,
+      "contribution_rank": 8,
+      "yoy_change": -4475.7
+    },
+    {
+      "year": 2,
+      "segment": "Young",
+      "product": "Credit card",
+      "contribution": 699.04,
+      "exits": 17,
+      "customers": 110,
+      "contribution_rank": 9,
+      "yoy_change": -5561.04
+    }
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "revenue": 103657.81,
+      "cost": 37988.65,
+      "credit_loss": 8141.71,
+      "contribution": 57527.45,
+      "rolling_3m": 57527.45,
+      "yoy_change": null
+    },
+    {
+      "month": 2,
+      "revenue": 103017.93,
+      "cost": 37420.22,
+      "credit_loss": 8050.52,
+      "contribution": 57547.19,
+      "rolling_3m": 57537.32,
+      "yoy_change": null
+    },
+    {
+      "month": 3,
+      "revenue": 103573.19,
+      "cost": 37726.5,
+      "credit_loss": 7895.88,
+      "contribution": 57950.81,
+      "rolling_3m": 57675.15,
+      "yoy_change": null
+    },
+    {
+      "month": 4,
+      "revenue": 102179.92,
+      "cost": 37484.67,
+      "credit_loss": 7882.02,
+      "contribution": 56813.23,
+      "rolling_3m": 57437.07666666667,
+      "yoy_change": null
+    },
+    {
+      "month": 5,
+      "revenue": 101133.72,
+      "cost": 37769.32,
+      "credit_loss": 7759.75,
+      "contribution": 55604.65,
+      "rolling_3m": 56789.56333333333,
+      "yoy_change": null
+    },
+    {
+      "month": 6,
+      "revenue": 101691.46,
+      "cost": 37311.42,
+      "credit_loss": 7995.99,
+      "contribution": 56384.05,
+      "rolling_3m": 56267.31,
+      "yoy_change": null
+    },
+    {
+      "month": 7,
+      "revenue": 101020.61,
+      "cost": 36987.61,
+      "credit_loss": 7870.47,
+      "contribution": 56162.53,
+      "rolling_3m": 56050.41,
+      "yoy_change": null
+    },
+    {
+      "month": 8,
+      "revenue": 100426.56,
+      "cost": 36656.83,
+      "credit_loss": 7768.27,
+      "contribution": 56001.46,
+      "rolling_3m": 56182.68,
+      "yoy_change": null
+    },
+    {
+      "month": 9,
+      "revenue": 100606.84,
+      "cost": 36872.94,
+      "credit_loss": 7792.89,
+      "contribution": 55941.01,
+      "rolling_3m": 56035.0,
+      "yoy_change": null
+    },
+    {
+      "month": 10,
+      "revenue": 99722.48,
+      "cost": 36487.29,
+      "credit_loss": 7835.24,
+      "contribution": 55399.95,
+      "rolling_3m": 55780.806666666664,
+      "yoy_change": null
+    },
+    {
+      "month": 11,
+      "revenue": 98648.14,
+      "cost": 36563.74,
+      "credit_loss": 7751.41,
+      "contribution": 54332.99,
+      "rolling_3m": 55224.65,
+      "yoy_change": null
+    },
+    {
+      "month": 12,
+      "revenue": 98104.84,
+      "cost": 36504.05,
+      "credit_loss": 7695.94,
+      "contribution": 53904.85,
+      "rolling_3m": 54545.92999999999,
+      "yoy_change": null
+    },
+    {
+      "month": 13,
+      "revenue": 105534.06,
+      "cost": 43434.41,
+      "credit_loss": 10436.08,
+      "contribution": 51663.57,
+      "rolling_3m": 53300.47,
+      "yoy_change": -5863.879999999997
+    },
+    {
+      "month": 14,
+      "revenue": 105516.99,
+      "cost": 42960.35,
+      "credit_loss": 10108.28,
+      "contribution": 52448.36,
+      "rolling_3m": 52672.26,
+      "yoy_change": -5098.830000000002
+    },
+    {
+      "month": 15,
+      "revenue": 104271.93,
+      "cost": 42576.93,
+      "credit_loss": 10593.11,
+      "contribution": 51101.89,
+      "rolling_3m": 51737.94,
+      "yoy_change": -6848.919999999998
+    },
+    {
+      "month": 16,
+      "revenue": 103955.67,
+      "cost": 42134.69,
+      "credit_loss": 10043.75,
+      "contribution": 51777.23,
+      "rolling_3m": 51775.82666666667,
+      "yoy_change": -5036.0
+    },
+    {
+      "month": 17,
+      "revenue": 103035.82,
+      "cost": 41834.73,
+      "credit_loss": 10065.13,
+      "contribution": 51135.96,
+      "rolling_3m": 51338.36000000001,
+      "yoy_change": -4468.690000000002
+    },
+    {
+      "month": 18,
+      "revenue": 101979.54,
+      "cost": 41533.6,
+      "credit_loss": 10051.72,
+      "contribution": 50394.22,
+      "rolling_3m": 51102.47,
+      "yoy_change": -5989.830000000002
+    },
+    {
+      "month": 19,
+      "revenue": 102321.23,
+      "cost": 41427.77,
+      "credit_loss": 9783.34,
+      "contribution": 51110.12,
+      "rolling_3m": 50880.1,
+      "yoy_change": -5052.409999999996
+    },
+    {
+      "month": 20,
+      "revenue": 100285.2,
+      "cost": 41063.41,
+      "credit_loss": 9686.47,
+      "contribution": 49535.32,
+      "rolling_3m": 50346.55333333334,
+      "yoy_change": -6466.139999999999
+    },
+    {
+      "month": 21,
+      "revenue": 99592.69,
+      "cost": 40328.88,
+      "credit_loss": 9631.36,
+      "contribution": 49632.45,
+      "rolling_3m": 50092.630000000005,
+      "yoy_change": -6308.560000000005
+    },
+    {
+      "month": 22,
+      "revenue": 99763.78,
+      "cost": 40325.04,
+      "credit_loss": 9890.52,
+      "contribution": 49548.22,
+      "rolling_3m": 49571.996666666666,
+      "yoy_change": -5851.729999999996
+    },
+    {
+      "month": 23,
+      "revenue": 97503.71,
+      "cost": 39737.41,
+      "credit_loss": 9607.71,
+      "contribution": 48158.59,
+      "rolling_3m": 49113.08666666667,
+      "yoy_change": -6174.4000000000015
+    },
+    {
+      "month": 24,
+      "revenue": 96663.11,
+      "cost": 39450.18,
+      "credit_loss": 9536.63,
+      "contribution": 47676.3,
+      "rolling_3m": 48461.03666666666,
+      "yoy_change": -6228.549999999996
+    }
+  ],
+  "cohort": [
+    {
+      "segment": "Mass",
+      "month": 1,
+      "active_at_start": 1198,
+      "exits": 4,
+      "retention": 1.0
+    },
+    {
+      "segment": "Mass",
+      "month": 2,
+      "active_at_start": 1194,
+      "exits": 3,
+      "retention": 0.996661101836394
+    },
+    {
+      "segment": "Mass",
+      "month": 3,
+      "active_at_start": 1191,
+      "exits": 5,
+      "retention": 0.9941569282136895
+    },
+    {
+      "segment": "Mass",
+      "month": 4,
+      "active_at_start": 1186,
+      "exits": 5,
+      "retention": 0.989983305509182
+    },
+    {
+      "segment": "Mass",
+      "month": 5,
+      "active_at_start": 1181,
+      "exits": 5,
+      "retention": 0.9858096828046744
+    },
+    {
+      "segment": "Mass",
+      "month": 6,
+      "active_at_start": 1176,
+      "exits": 4,
+      "retention": 0.9816360601001669
+    },
+    {
+      "segment": "Mass",
+      "month": 7,
+      "active_at_start": 1172,
+      "exits": 5,
+      "retention": 0.9782971619365609
+    },
+    {
+      "segment": "Mass",
+      "month": 8,
+      "active_at_start": 1167,
+      "exits": 3,
+      "retention": 0.9741235392320534
+    },
+    {
+      "segment": "Mass",
+      "month": 9,
+      "active_at_start": 1164,
+      "exits": 5,
+      "retention": 0.9716193656093489
+    },
+    {
+      "segment": "Mass",
+      "month": 10,
+      "active_at_start": 1159,
+      "exits": 4,
+      "retention": 0.9674457429048414
+    },
+    {
+      "segment": "Mass",
+      "month": 11,
+      "active_at_start": 1155,
+      "exits": 3,
+      "retention": 0.9641068447412354
+    },
+    {
+      "segment": "Mass",
+      "month": 12,
+      "active_at_start": 1152,
+      "exits": 1,
+      "retention": 0.9616026711185309
+    },
+    {
+      "segment": "Mass",
+      "month": 13,
+      "active_at_start": 1151,
+      "exits": 10,
+      "retention": 0.9607679465776294
+    },
+    {
+      "segment": "Mass",
+      "month": 14,
+      "active_at_start": 1141,
+      "exits": 7,
+      "retention": 0.9524207011686143
+    },
+    {
+      "segment": "Mass",
+      "month": 15,
+      "active_at_start": 1134,
+      "exits": 9,
+      "retention": 0.9465776293823038
+    },
+    {
+      "segment": "Mass",
+      "month": 16,
+      "active_at_start": 1125,
+      "exits": 9,
+      "retention": 0.9390651085141903
+    },
+    {
+      "segment": "Mass",
+      "month": 17,
+      "active_at_start": 1116,
+      "exits": 6,
+      "retention": 0.9315525876460768
+    },
+    {
+      "segment": "Mass",
+      "month": 18,
+      "active_at_start": 1110,
+      "exits": 2,
+      "retention": 0.9265442404006677
+    },
+    {
+      "segment": "Mass",
+      "month": 19,
+      "active_at_start": 1108,
+      "exits": 11,
+      "retention": 0.9248747913188647
+    },
+    {
+      "segment": "Mass",
+      "month": 20,
+      "active_at_start": 1097,
+      "exits": 10,
+      "retention": 0.9156928213689483
+    },
+    {
+      "segment": "Mass",
+      "month": 21,
+      "active_at_start": 1087,
+      "exits": 1,
+      "retention": 0.9073455759599333
+    },
+    {
+      "segment": "Mass",
+      "month": 22,
+      "active_at_start": 1086,
+      "exits": 11,
+      "retention": 0.9065108514190318
+    },
+    {
+      "segment": "Mass",
+      "month": 23,
+      "active_at_start": 1075,
+      "exits": 10,
+      "retention": 0.8973288814691152
+    },
+    {
+      "segment": "Mass",
+      "month": 24,
+      "active_at_start": 1065,
+      "exits": 1,
+      "retention": 0.8889816360601002
+    },
+    {
+      "segment": "Premium",
+      "month": 1,
+      "active_at_start": 428,
+      "exits": 1,
+      "retention": 1.0
+    },
+    {
+      "segment": "Premium",
+      "month": 2,
+      "active_at_start": 427,
+      "exits": 3,
+      "retention": 0.9976635514018691
+    },
+    {
+      "segment": "Premium",
+      "month": 3,
+      "active_at_start": 424,
+      "exits": 4,
+      "retention": 0.9906542056074766
+    },
+    {
+      "segment": "Premium",
+      "month": 4,
+      "active_at_start": 420,
+      "exits": 0,
+      "retention": 0.9813084112149533
+    },
+    {
+      "segment": "Premium",
+      "month": 5,
+      "active_at_start": 420,
+      "exits": 1,
+      "retention": 0.9813084112149533
+    },
+    {
+      "segment": "Premium",
+      "month": 6,
+      "active_at_start": 419,
+      "exits": 5,
+      "retention": 0.9789719626168224
+    },
+    {
+      "segment": "Premium",
+      "month": 7,
+      "active_at_start": 414,
+      "exits": 2,
+      "retention": 0.9672897196261683
+    },
+    {
+      "segment": "Premium",
+      "month": 8,
+      "active_at_start": 412,
+      "exits": 2,
+      "retention": 0.9626168224299065
+    },
+    {
+      "segment": "Premium",
+      "month": 9,
+      "active_at_start": 410,
+      "exits": 0,
+      "retention": 0.9579439252336449
+    },
+    {
+      "segment": "Premium",
+      "month": 10,
+      "active_at_start": 410,
+      "exits": 0,
+      "retention": 0.9579439252336449
+    },
+    {
+      "segment": "Premium",
+      "month": 11,
+      "active_at_start": 410,
+      "exits": 1,
+      "retention": 0.9579439252336449
+    },
+    {
+      "segment": "Premium",
+      "month": 12,
+      "active_at_start": 409,
+      "exits": 0,
+      "retention": 0.955607476635514
+    },
+    {
+      "segment": "Premium",
+      "month": 13,
+      "active_at_start": 409,
+      "exits": 2,
+      "retention": 0.955607476635514
+    },
+    {
+      "segment": "Premium",
+      "month": 14,
+      "active_at_start": 407,
+      "exits": 3,
+      "retention": 0.9509345794392523
+    },
+    {
+      "segment": "Premium",
+      "month": 15,
+      "active_at_start": 404,
+      "exits": 1,
+      "retention": 0.9439252336448598
+    },
+    {
+      "segment": "Premium",
+      "month": 16,
+      "active_at_start": 403,
+      "exits": 3,
+      "retention": 0.9415887850467289
+    },
+    {
+      "segment": "Premium",
+      "month": 17,
+      "active_at_start": 400,
+      "exits": 4,
+      "retention": 0.9345794392523364
+    },
+    {
+      "segment": "Premium",
+      "month": 18,
+      "active_at_start": 396,
+      "exits": 2,
+      "retention": 0.9252336448598131
+    },
+    {
+      "segment": "Premium",
+      "month": 19,
+      "active_at_start": 394,
+      "exits": 6,
+      "retention": 0.9205607476635514
+    },
+    {
+      "segment": "Premium",
+      "month": 20,
+      "active_at_start": 388,
+      "exits": 4,
+      "retention": 0.9065420560747663
+    },
+    {
+      "segment": "Premium",
+      "month": 21,
+      "active_at_start": 384,
+      "exits": 2,
+      "retention": 0.897196261682243
+    },
+    {
+      "segment": "Premium",
+      "month": 22,
+      "active_at_start": 382,
+      "exits": 2,
+      "retention": 0.8925233644859814
+    },
+    {
+      "segment": "Premium",
+      "month": 23,
+      "active_at_start": 380,
+      "exits": 1,
+      "retention": 0.8878504672897196
+    },
+    {
+      "segment": "Premium",
+      "month": 24,
+      "active_at_start": 379,
+      "exits": 3,
+      "retention": 0.8855140186915887
+    },
+    {
+      "segment": "Young",
+      "month": 1,
+      "active_at_start": 374,
+      "exits": 1,
+      "retention": 1.0
+    },
+    {
+      "segment": "Young",
+      "month": 2,
+      "active_at_start": 373,
+      "exits": 2,
+      "retention": 0.9973262032085561
+    },
+    {
+      "segment": "Young",
+      "month": 3,
+      "active_at_start": 371,
+      "exits": 3,
+      "retention": 0.9919786096256684
+    },
+    {
+      "segment": "Young",
+      "month": 4,
+      "active_at_start": 368,
+      "exits": 0,
+      "retention": 0.983957219251337
+    },
+    {
+      "segment": "Young",
+      "month": 5,
+      "active_at_start": 368,
+      "exits": 2,
+      "retention": 0.983957219251337
+    },
+    {
+      "segment": "Young",
+      "month": 6,
+      "active_at_start": 366,
+      "exits": 1,
+      "retention": 0.9786096256684492
+    },
+    {
+      "segment": "Young",
+      "month": 7,
+      "active_at_start": 365,
+      "exits": 3,
+      "retention": 0.9759358288770054
+    },
+    {
+      "segment": "Young",
+      "month": 8,
+      "active_at_start": 362,
+      "exits": 4,
+      "retention": 0.9679144385026738
+    },
+    {
+      "segment": "Young",
+      "month": 9,
+      "active_at_start": 358,
+      "exits": 2,
+      "retention": 0.9572192513368984
+    },
+    {
+      "segment": "Young",
+      "month": 10,
+      "active_at_start": 356,
+      "exits": 1,
+      "retention": 0.9518716577540107
+    },
+    {
+      "segment": "Young",
+      "month": 11,
+      "active_at_start": 355,
+      "exits": 1,
+      "retention": 0.9491978609625669
+    },
+    {
+      "segment": "Young",
+      "month": 12,
+      "active_at_start": 354,
+      "exits": 0,
+      "retention": 0.946524064171123
+    },
+    {
+      "segment": "Young",
+      "month": 13,
+      "active_at_start": 354,
+      "exits": 5,
+      "retention": 0.946524064171123
+    },
+    {
+      "segment": "Young",
+      "month": 14,
+      "active_at_start": 349,
+      "exits": 6,
+      "retention": 0.9331550802139037
+    },
+    {
+      "segment": "Young",
+      "month": 15,
+      "active_at_start": 343,
+      "exits": 2,
+      "retention": 0.9171122994652406
+    },
+    {
+      "segment": "Young",
+      "month": 16,
+      "active_at_start": 341,
+      "exits": 7,
+      "retention": 0.9117647058823529
+    },
+    {
+      "segment": "Young",
+      "month": 17,
+      "active_at_start": 334,
+      "exits": 5,
+      "retention": 0.893048128342246
+    },
+    {
+      "segment": "Young",
+      "month": 18,
+      "active_at_start": 329,
+      "exits": 6,
+      "retention": 0.8796791443850267
+    },
+    {
+      "segment": "Young",
+      "month": 19,
+      "active_at_start": 323,
+      "exits": 2,
+      "retention": 0.8636363636363636
+    },
+    {
+      "segment": "Young",
+      "month": 20,
+      "active_at_start": 321,
+      "exits": 3,
+      "retention": 0.8582887700534759
+    },
+    {
+      "segment": "Young",
+      "month": 21,
+      "active_at_start": 318,
+      "exits": 4,
+      "retention": 0.8502673796791443
+    },
+    {
+      "segment": "Young",
+      "month": 22,
+      "active_at_start": 314,
+      "exits": 1,
+      "retention": 0.839572192513369
+    },
+    {
+      "segment": "Young",
+      "month": 23,
+      "active_at_start": 313,
+      "exits": 5,
+      "retention": 0.8368983957219251
+    },
+    {
+      "segment": "Young",
+      "month": 24,
+      "active_at_start": 308,
+      "exits": 2,
+      "retention": 0.8235294117647058
+    }
+  ],
+  "quality": [
+    {
+      "control": "orphan",
+      "failures": 0
+    },
+    {
+      "control": "negative",
+      "failures": 0
+    },
+    {
+      "control": "after_exit",
+      "failures": 0
+    },
+    {
+      "control": "duplicate",
+      "failures": 0
+    }
+  ]
+}
